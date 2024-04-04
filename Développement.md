@@ -1,13 +1,13 @@
 ****Les technologie****
 * Frontend : 
 
-HTML 
-CSS
-Javascript
-Bootstrap
+HTML ,
+CSS,
+Javascript,
+Bootstrap,
 
 * Backend: 
 
-PHP
-PUyhon 
-Django 
+PHP,
+PUyhon ,
+Django ,
