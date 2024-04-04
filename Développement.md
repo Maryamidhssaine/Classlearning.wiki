@@ -1,18 +1,18 @@
 ****Les technologie****
 ***
 
-* Frontend : 
+* ****Frontend**** : 
 
 HTML ,
 CSS,
 Javascript,
-Bootstrap,
+[Bootstrap](https://www.hostinger.fr/tutoriels/cest-quoi-bootstrap),
 
-* Backend: 
+***** Backend ****:
 
 PHP,
 PUyhon ,
-Django ,
+[Django](https://python.doctor/page-django-introduction-python) ,
 
 Méthodologie 
 ***
