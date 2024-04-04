@@ -8,8 +8,7 @@ CSS,
 Javascript,
 [Bootstrap](https://www.hostinger.fr/tutoriels/cest-quoi-bootstrap),
 
-***** Backend ****:
-
+***** Backend :****
 PHP,
 PUyhon ,
 [Django](https://python.doctor/page-django-introduction-python) ,
