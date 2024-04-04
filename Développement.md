@@ -12,7 +12,10 @@ Javascript,
 
 PHP,
 PUyhon ,
-[Django](https://python.doctor/page-django-introduction-python) ,
+[Django](https://python.doctor/page-django-introduction-python)
+
+***
+
 
 ****Méthodologie****
  
